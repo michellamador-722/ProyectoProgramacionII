@@ -1,0 +1,23 @@
+========================================
+         SUPERMERCADO - FACTURA         
+========================================
+Fecha/Hora: 14/12/2026 20:36:41
+----------------------------------------
+CÓDIGO   NOMBRE               CANT  TOTAL   
+----------------------------------------
+001      Leche Entera Sula    1     L.28.50   
+002      Leche Descremada L   1     L.29.00   
+003      Cartón de Huevos M   1     L.115.00  
+004      Queso Fresco Lenca   1     L.55.00   
+005      Mantequilla Crema    1     L.32.00   
+----------------------------------------
+FECHA DE CADUCIDAD: 18/02/2027
+ARTÍCULOS:          5
+SUBTOTAL:           L. 259.50
+ISV (15%):          L. 38.93
+TOTAL A PAGAR:      L. 298.43
+EFECTIVO:           L. 300.00
+CAMBIO:             L. 1.57
+========================================
+       ¡GRACIAS POR SU PREFERENCIA!     
+========================================
