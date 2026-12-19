@@ -1,0 +1,22 @@
+========================================
+         SUPERMERCADO - FACTURA         
+========================================
+Fecha/Hora: 18/12/2026 22:52:30
+----------------------------------------
+CÓDIGO   NOMBRE               CANT  TOTAL   
+----------------------------------------
+001      Leche Entera Sula    1     L.28.50   
+046      Foco LED 9W          1     L.45.00   
+043      Servilletas de Pap   1     L.20.00   
+048      Tomates (libra)      2     L.36.00   
+----------------------------------------
+FECHA DE CADUCIDAD: 23/12/2026
+ARTÍCULOS:          5
+SUBTOTAL:           L. 129.50
+ISV (15%):          L. 19.43
+TOTAL A PAGAR:      L. 148.93
+EFECTIVO:           L. 200.00
+CAMBIO:             L. 51.07
+========================================
+       ¡GRACIAS POR SU PREFERENCIA!     
+========================================
